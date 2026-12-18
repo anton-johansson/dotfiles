@@ -9,6 +9,9 @@ export PATH="$PATH:$DOTFILES_SCRIPTS"
 M2_HOME="/opt/apache-maven"
 PATH="$PATH:$M2_HOME/bin"
 
+# Configure local binaries
+PATH="$PATH:/home/$USER/.local/bin"
+
 # Oh my zsh
 SPACESHIP_TIME_SHOW=true
 SPACESHIP_CHAR_SYMBOL=❯
