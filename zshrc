@@ -26,9 +26,9 @@ plugins=(git zsh-syntax-highlighting zsh-autosuggestions)
 source ~/.dotfiles/zsh/oh-my-zsh/oh-my-zsh.sh
 
 # fnm
-FNM_PATH="/home/viantjoh/.local/share/fnm"
+FNM_PATH="/home/$USER/.local/share/fnm"
 if [ -d "$FNM_PATH" ]; then
-  export PATH="/home/viantjoh/.local/share/fnm:$PATH"
+  export PATH="/home/$USER/.local/share/fnm:$PATH"
   eval "`fnm env`"
 fi
 
